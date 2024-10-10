@@ -8,3 +8,6 @@ Los pasos para crear un proyecto en **NetBeans** es el siguiente
 
 ## 3. Al hacer clic se abre una nueva pestaña en la cual se debe elegir la dirección donde se encuentra instalado **Java** y se debe elegir  específicamente en **Java aplication** y por ultimo clic en **next** 
 ![image](https://github.com/user-attachments/assets/79ae3e5a-31b2-4122-8e03-2d5ce1431ba0)
+
+## 4. Luego se deberá elegir el nombre del proyecto y la dirección donde se quiera guardar el proyecto y por ultimo clic en **finish**
+![image](https://github.com/user-attachments/assets/60425454-2cdc-4bab-9414-9f3d01f8ed06)
