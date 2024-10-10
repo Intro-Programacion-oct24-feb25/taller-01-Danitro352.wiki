@@ -1,13 +1,17 @@
 # Mi primer proyecto
 Los pasos para crear un proyecto en **NetBeans** es el siguiente 
-## 1. Abrir NetBeans 
+## 1. Primer paso
+Abrir NetBeans 
 ![image](https://github.com/user-attachments/assets/639f0107-b09d-43d6-a2ec-11b369819f9b)
 
-## 2. Hacer clic en la parte superior izquierda en el botón **File** y luego **New Proyect**
+## 2. Segundo paso
+Hacer clic en la parte superior izquierda en el botón **File** y luego **New Proyect**
 ![image](https://github.com/user-attachments/assets/f6c8fab0-8387-4fca-be9e-0eb003a274bf)
 
-## 3. Al hacer clic se abre una nueva pestaña en la cual se debe elegir la dirección donde se encuentra instalado **Java** y se debe elegir  específicamente en **Java aplication** y por ultimo clic en **next** 
+## 3. Tercer paso
+Al hacer clic se abre una nueva pestaña en la cual se debe elegir la dirección donde se encuentra instalado **Java** y se debe elegir  específicamente en **Java aplication** y por ultimo clic en **next** 
 ![image](https://github.com/user-attachments/assets/79ae3e5a-31b2-4122-8e03-2d5ce1431ba0)
 
-## 4. Luego se deberá elegir el nombre del proyecto y la dirección donde se quiera guardar el proyecto y por ultimo clic en **finish**
+## 4. Cuarto paso
+Luego se deberá elegir el nombre del proyecto y la dirección donde se quiera guardar el proyecto y por ultimo clic en **finish**
 ![image](https://github.com/user-attachments/assets/60425454-2cdc-4bab-9414-9f3d01f8ed06)
