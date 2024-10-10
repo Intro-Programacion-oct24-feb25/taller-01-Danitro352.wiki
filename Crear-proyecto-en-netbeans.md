@@ -15,3 +15,8 @@ Al hacer clic se abre una nueva pestaña en la cual se debe elegir la dirección
 ## 4. Cuarto paso
 Luego se deberá elegir el nombre del proyecto y la dirección donde se quiera guardar el proyecto y por ultimo clic en **finish**
 ![image](https://github.com/user-attachments/assets/60425454-2cdc-4bab-9414-9f3d01f8ed06)
+
+## 5. Quinto paso
+Se abrirá una nueva pestaña en la cual se colocara el código necesario
+![image](https://github.com/user-attachments/assets/c2c76057-8c65-410b-9977-fd4a6da851b5)
+
