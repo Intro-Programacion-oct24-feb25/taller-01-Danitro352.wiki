@@ -20,3 +20,14 @@ Luego se deberá elegir el nombre del proyecto y la dirección donde se quiera g
 Se abrirá una nueva pestaña en la cual se colocara el código necesario
 ![image](https://github.com/user-attachments/assets/c2c76057-8c65-410b-9977-fd4a6da851b5)
 
+## 6.Sexto paso
+Se debera aplastar la tecla **enter** en el teclado y asi abajo del texto **_Todo code aplication here_** se debera insertar el siguiente codigo: **System.out.println("Hola Mundo");**
+![image](https://github.com/user-attachments/assets/bece19f2-4b50-48cd-99d7-9f1505ee1ced)
+
+## 7. Septimo paso
+Ahora se debera ir a la parte superior al boton con forma de flecha verde 
+![image](https://github.com/user-attachments/assets/ff72b82d-5ac0-4861-b09d-6e07ffa04c05)
+
+8. Octavo paso 
+Disfruta del programa
+![image](https://github.com/user-attachments/assets/24ab2d06-4a76-42f0-85f3-8ae32be86528)
