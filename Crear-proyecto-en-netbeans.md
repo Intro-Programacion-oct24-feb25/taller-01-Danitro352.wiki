@@ -87,5 +87,25 @@ Después de aceptar los términos y condiciones, seleccionamos nuestra ruta de i
 ![image](https://github.com/user-attachments/assets/f5e0e2f4-fbc0-4018-98c1-f39d520180e1)
 
 ## Septimo paso
-Finalmente aplastaremos en el botón _install_, luego en _finish _ y procederá a instalarse el programa NetBeans
+Finalmente aplastaremos en el botón _install_, luego en _finish_ y procederá a instalarse el programa NetBeans
 ![image](https://github.com/user-attachments/assets/0d0fb3b5-ee34-4ea3-bd1c-d32a16be8880)
+
+# Instalacion de **Python**
+## Primer paso 
+Abrimos nuestro buscador y buscamos _Intalar Python_ y aplastaremos en el primer link
+![image](https://github.com/user-attachments/assets/27950602-be2b-4bf6-b589-ee58f8761d14)
+
+## Segundo paso 
+Nos dirigirá a una pagina como esta, en la cual aplastaremos el botón amarillo que dice _download _ y comenzara la instalacion de nuestro programa
+![image](https://github.com/user-attachments/assets/701d1ef5-5ba4-4f2a-8cd8-a21b61aa9526)
+
+## Tercer paso
+Abriremos nuestro programa instalado el cual abrirá una pestaña como esta, en donde podemos elegir el sitio de instalación o el predeterminado de nuestro computador 
+![image](https://github.com/user-attachments/assets/aee5a84a-3fa2-4840-be9e-ac37c776464e)
+
+## Cuarto paso 
+Una vez elegido la dirección de instalación comenzara a instalarse el programa Python y una vez instalado ya podremos disfrutar de nuestro nuevo programa
+![image](https://github.com/user-attachments/assets/1f2896c2-333d-42cb-a2af-eb9d36e2fa15)
+
+
+
