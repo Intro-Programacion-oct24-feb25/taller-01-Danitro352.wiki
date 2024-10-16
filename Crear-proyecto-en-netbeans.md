@@ -28,6 +28,6 @@ Se debera aplastar la tecla **enter** en el teclado y asi abajo del texto **_Tod
 Ahora se debera ir a la parte superior al boton con forma de flecha verde 
 ![image](https://github.com/user-attachments/assets/ff72b82d-5ac0-4861-b09d-6e07ffa04c05)
 
-8. Octavo paso 
-Disfruta del programa
+## 8. Octavo paso 
+**Disfruta del programa**
 ![image](https://github.com/user-attachments/assets/24ab2d06-4a76-42f0-85f3-8ae32be86528)
