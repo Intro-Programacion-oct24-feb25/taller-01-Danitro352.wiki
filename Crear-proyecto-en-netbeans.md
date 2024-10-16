@@ -61,6 +61,31 @@ Presionamos nuevamente el botón **next** y procederá a hacer la respectiva ins
 
 ![image](https://github.com/user-attachments/assets/6dfe48a0-0e89-4467-be29-40abb6ad8ef9)
 
-# Instalacion de **NeatBeans**
+# Instalacion de **NetBeans**
+## Primer paso
 Abrimos nuestro navegador y buscamos _descargar Neatbeans_
 ![image](https://github.com/user-attachments/assets/87ba9a06-8151-4974-bf5e-be04049e73c3)
+
+## Segundo paso
+Nos redirigirá  a la siguiente ventana en la cual aplastaremos el botón **Download** y procedera
+![image](https://github.com/user-attachments/assets/c7d81590-7db3-4aef-9e42-071c06a06a90)
+
+## Tercer paso 
+Se abrira la siguiente ventana en el apartado **Instalers and Packers** en la cual buscaremos nuestro sistema operativo ya sea x64 o x32
+![image](https://github.com/user-attachments/assets/5793ba83-230c-4329-acb6-378033b8f190)
+
+## Cuarto paso
+Una vez dirigidos a la ultima ventana seleccionaremos el primer link para comenzar la descarga de el launcher
+![image](https://github.com/user-attachments/assets/30657942-8a93-4f3e-8e5b-4d4daaa6b57b)
+
+## Quinto paso
+Abriremos el archivo instalado y se nos abrirá esta pestaña en la que seleccionaremos el botón _next _
+![image](https://github.com/user-attachments/assets/36a63b95-2b5a-4373-a395-0298d0d65e35)
+
+## Sexto paso 
+Después de aceptar los términos y condiciones, seleccionamos nuestra ruta de instalación y luego el botón _next_
+![image](https://github.com/user-attachments/assets/f5e0e2f4-fbc0-4018-98c1-f39d520180e1)
+
+## Septimo paso
+Finalmente aplastaremos en el botón _install_, luego en _finish _ y procederá a instalarse el programa NetBeans
+![image](https://github.com/user-attachments/assets/0d0fb3b5-ee34-4ea3-bd1c-d32a16be8880)
