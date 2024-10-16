@@ -31,3 +31,36 @@ Ahora se debera ir a la parte superior al boton con forma de flecha verde
 ## 8. Octavo paso 
 **Disfruta del programa**
 ![image](https://github.com/user-attachments/assets/24ab2d06-4a76-42f0-85f3-8ae32be86528)
+
+# Instalación de **JAVA**
+## Primer paso
+Ir a nuestro navegador, buscar **_JDK_** y aplastar el primer link
+
+![image](https://github.com/user-attachments/assets/1dcaece6-cdff-43e7-9bfb-f97e3b36a500)
+
+## Segundo paso 
+Nos redirigirá a esta pagina y seleccionaremos nuestro sistema operativo, en mi caso es Windows 
+![image](https://github.com/user-attachments/assets/d90e5fb3-3fad-40a4-8071-2c368626ee60)
+
+## Tercer paso 
+Descargamos el "installer" x64 o x32 dependiendo de su sistema operativo 
+![image](https://github.com/user-attachments/assets/826c1c28-06a1-4795-805e-709688f87fa3)
+
+## Cuarto paso
+Una vez instalado abriremos el archivo y nos aparecera una pestaña como esta:
+
+![image](https://github.com/user-attachments/assets/09962449-2ecd-4180-baa1-0b5505a54505)
+
+## Quinto paso
+Aplastaremos el botón **next** y seleccionamos la ruta donde quiera ser instalado JAVA
+
+![image](https://github.com/user-attachments/assets/c1cbc6b6-dbdc-4974-a32f-78882d2dbd95)
+
+## Sexto paso
+Presionamos nuevamente el botón **next** y procederá a hacer la respectiva instalación del programa hasta llegar a una pestaña donde se debe aplastar el botón **close** y con todo esto ya puede disfrutar de **JAVA** en su ordenador
+
+![image](https://github.com/user-attachments/assets/6dfe48a0-0e89-4467-be29-40abb6ad8ef9)
+
+# Instalacion de **NeatBeans**
+Abrimos nuestro navegador y buscamos _descargar Neatbeans_
+![image](https://github.com/user-attachments/assets/87ba9a06-8151-4974-bf5e-be04049e73c3)
