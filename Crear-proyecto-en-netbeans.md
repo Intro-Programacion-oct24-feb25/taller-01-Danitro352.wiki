@@ -107,5 +107,24 @@ Abriremos nuestro programa instalado el cual abrirá una pestaña como esta, en 
 Una vez elegido la dirección de instalación comenzara a instalarse el programa Python y una vez instalado ya podremos disfrutar de nuestro nuevo programa
 ![image](https://github.com/user-attachments/assets/1f2896c2-333d-42cb-a2af-eb9d36e2fa15)
 
+# Instalacion de _**Sublimetext**_
+## Primer paso 
+Abriremos nuestro navegador y buscaremos _instalar sublimetext_ y abriremos el primer link
+![image](https://github.com/user-attachments/assets/2c764472-a30f-4e78-84c3-9d3407e8e526)
 
+## Segundo paso
+Nos dirigirá a una nueva pestaña en la cual buscaremos nuestro sistema operativo ya sea x64 o x32 (en mi caso Windows)
+![image](https://github.com/user-attachments/assets/7a15e9d3-5f1f-4654-bdba-f9dec6b90dc9)
+
+## Tercer paso
+Y comenzara la descarga del programa 
+![image](https://github.com/user-attachments/assets/cb5e02e6-496f-4cc8-be30-0c8373a4e1f3)
+
+## Cuarto paso  
+Abriremos el archivo instalado el cual nos abrira una pestaña como esta en la cual podremos elejir el destino de instalacion del programa, una vez elegido aplastaremos en el boton _next_
+![image](https://github.com/user-attachments/assets/ad8f7138-6cae-42cc-b836-3b238145c01d)
+
+## Quinto paso
+Llegaremos a una pestaña como esta, donde aplastaremos el botón _install_ para que comience a instalar el programa Sublimetext, por ultimo hacemos click en finish y podremos disfrutar de nuestro nuevo programa
+![image](https://github.com/user-attachments/assets/f921616b-0470-4a85-b95b-37d77bc45ff3)
 
